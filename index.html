@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}</style>
+<title>متجر رؤية</title>
+<meta name="claude:search" content="متجر ملابس عربي باسم رؤية. يختار الزائر القطع والمقاسات، يضيفها للسلة، ويرسل الطلب على واتساب. Arabic clothing online store with a cart and WhatsApp ordering.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Aref+Ruqaa:wght@700&family=Tajawal:wght@500&family=Pacifico&family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+/* layout: nameplate, category chips, product grid, order form, sticky cart bar */
+:root{--bg:#efefec;--card:#fff;--fg:#202126;--muted:#5c5e66;--line:#cbccd1;--accent:#5c2233;--on:#fff;--tile:#dadbdf;
+--display:"Reem Kufi",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body);direction:rtl}
+.wrap{max-width:900px;margin:auto;padding-block:24px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font:700 68px/1.5 "Aref Ruqaa",serif;margin:0;color:var(--accent)}
+h2{font:500 26px var(--display);margin:32px 0 12px}
+p{margin:0}.muted{color:var(--muted)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.primary,.chip[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.brands{display:grid;grid-template-columns:1fr;gap:8px}
+dialog{margin:0 0 0 auto;padding:0;border:0;width:min(280px,82vw);height:100%;max-height:100dvh;background:var(--card);color:var(--fg)}
+dialog::backdrop{background:rgb(0 0 0/.5)}
+.side{display:flex;flex-direction:column;gap:10px;min-height:100%;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+.side h2{margin:8px 0 0}.side hr{width:100%;border:0;border-top:1px solid var(--line)}
+#openMenu{margin-bottom:8px}
+#menu{width:min(300px,86vw);border-radius:24px 0 0 24px;background:var(--bg)}
+#menu[open]{animation:slide .25s ease-out}
+@keyframes slide{from{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){#menu[open]{animation:none}}
+#menu .side{padding-top:0;gap:8px}
+.mhead{display:flex;justify-content:space-between;align-items:center;margin:0 -16px 8px;padding:calc(18px + env(safe-area-inset-top,0px)) 16px 18px;background:var(--accent);color:#fff}
+.mhead strong{font:700 30px "Aref Ruqaa",serif}.mhead span{font:400 24px "Pacifico",cursive}
+#menu .mhead button{width:38px;height:38px;border-radius:50%;border:0;background:rgb(255 255 255/.18);color:#fff;padding:0}
+#menu .side>button{display:flex;justify-content:space-between;align-items:center;text-align:right;border:0;border-radius:14px;padding:13px 16px;font-weight:600;box-shadow:0 2px 8px rgb(0 0 0/.06)}
+#menu .side>button::after{content:"‹";font-size:22px;line-height:1;color:var(--muted)}
+#menu .side h2{font-size:18px;color:var(--muted);margin:10px 4px 2px}
+#menu .side hr{display:none}
+#menu .side>button[data-go="plus"]{margin-top:14px}
+#menu .brands button{display:flex;align-items:center;gap:12px;border:0;border-radius:14px;padding:10px 16px;font-size:19px;text-align:right;box-shadow:0 2px 8px rgb(0 0 0/.06)}
+#menu .brands button::before{content:"";width:14px;height:14px;border-radius:50%;background:#5b7396;flex:none}
+#menu .brands button:nth-child(2)::before{background:#d98a72}
+#menu .brands button:nth-child(3)::before{background:#82a389}
+#menu .brands button:nth-child(4)::before{background:#c49a55}
+#menu .brands button:nth-child(5)::before{background:#56929d}
+#menu .brands button:nth-child(6)::before{background:#9e6274}
+#menu .brands button[aria-pressed="true"]{background:var(--accent);color:#fff}
+h1{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+h1 span{font:400 50px "Pacifico",cursive}
+header,#brandTitle{text-align:center}
+#welcome{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+#welcome button{position:relative;overflow:hidden;border:0;border-radius:22px;min-height:230px;padding:20px;color:#fff;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px;box-shadow:0 10px 24px rgb(20 20 60/.25);background:linear-gradient(135deg,#2a1f8f,#7b4dff);transition:transform .2s}
+#welcome button:nth-child(3n+2){background:linear-gradient(135deg,#8f1f4b,#e8603c)}
+#welcome button:nth-child(3n){background:linear-gradient(135deg,#07514a,#12a37c)}
+#welcome button:nth-child(4){background:linear-gradient(135deg,#8a4b00,#e8a51c)}
+#welcome button:nth-child(5){background:linear-gradient(135deg,#0d3f78,#1f9bc4)}
+#welcome button:nth-child(6){background:linear-gradient(135deg,#5b0f5e,#d63a86)}
+#welcome button:nth-child(1){background:#5b7396}
+#welcome button:nth-child(2){background:#d98a72}
+#welcome button:nth-child(3){background:#82a389}
+#welcome button:nth-child(4){background:#c49a55}
+#welcome button:nth-child(5){background:#56929d}
+#welcome button:nth-child(6){background:#9e6274}
+header{border-top:1px solid var(--line);padding-top:8px}
+@media (min-width:700px){#welcome{grid-template-columns:repeat(3,1fr)}#welcome button{min-height:215px}#welcome svg{width:90px;height:115px}#welcome img{width:88px;height:118px}}
+#welcome button:hover,#welcome button:active{transform:scale(1.02)}
+#welcome button::before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:rgb(255 255 255/.14);top:-70px;left:-50px}
+#welcome .shots{position:absolute;left:8px;top:16px;display:flex;direction:ltr}
+#welcome svg{width:110px;height:140px;transform:rotate(-10deg);filter:drop-shadow(0 8px 8px rgb(0 0 0/.35))}
+#welcome svg+svg{margin-left:-35px;transform:rotate(12deg) translateY(16px)}
+.open{padding:0;border:0;border-radius:0;background:none}
+#detail{margin:auto;width:min(400px,94vw);height:fit-content;max-height:92dvh;border-radius:18px}
+.detail{display:grid;gap:10px;padding:14px;text-align:center}.detail h2{margin:0}
+.detail h2,.detail p,.detail select,.detail button{font-family:"El Messiri",var(--body)}
+.detail h2{font-weight:700;font-size:30px}.detail p{font-size:18px}
+.detail .shot{display:flex;justify-content:center;background:var(--tile);border-radius:14px;overflow:hidden}
+.shot img{width:min(280px,100%);max-height:45dvh;object-fit:contain}.shot svg{width:70%;max-height:45dvh}
+.photo{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+#welcome img{width:105px;height:140px;object-fit:cover;border-radius:14px;transform:rotate(-8deg);box-shadow:0 8px 16px rgb(0 0 0/.4)}
+#welcome img+img{margin-left:-30px;transform:rotate(10deg) translateY(16px)}
+#welcome svg path{fill:#fff}
+#welcome svg+svg path{fill:#fff;fill-opacity:.45}
+#welcome b{position:relative;font:700 36px var(--display)}
+#welcome em{position:relative;font-style:normal;font-weight:600;background:#fff;color:#181c33;border-radius:99px;padding:6px 18px}.brands button{font:500 22px "Tajawal",var(--body);padding:12px 8px;border-radius:12px}.brands button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}.chip{border-radius:99px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.item{background:var(--card);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.pic{background:var(--tile);display:grid;place-items:center;padding:14px}.pic svg{width:100%;max-width:130px;height:130px}
+.info{padding:10px;display:flex;flex-direction:column;gap:8px;flex:1}
+.info b{font-weight:600}.price{color:var(--accent);font-weight:600}
+select,input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+.info .primary{margin-top:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row span{min-width:0}.qty{display:flex;gap:8px;align-items:center}.qty button{padding:2px 12px}
+form{display:grid;gap:10px;margin-top:14px}
+#out{margin-top:14px;display:grid;gap:8px}
+a.primary{display:block;text-align:center;padding:10px;border-radius:8px;text-decoration:none}
+.bar{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar button{width:100%;max-width:868px;display:block;margin:auto}
+/* شاشة الافتتاح: الاسم في النص وبعدين يطلع فوق */
+.splash{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:gone 4s forwards}
+.splash::before{content:"";position:absolute;inset:0;background:var(--bg);animation:bgfade 4s forwards}
+.splash h1{position:relative;direction:rtl;animation:rise 4s ease-in-out forwards}
+header h1{animation:appear 4s step-end backwards}
+@keyframes rise{0%{opacity:0;transform:scale(.8)}25%,60%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:translateY(calc(133px + env(safe-area-inset-top,0px) - 50vh)) scale(1)}}
+@keyframes bgfade{0%,60%{opacity:1}100%{opacity:0}}
+@keyframes appear{0%{opacity:0}100%{opacity:1}}
+@keyframes gone{to{visibility:hidden}}
+@supports (height:100dvh){@keyframes rise{0%{opacity:0;transform:scale(.8)}25%,60%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:translateY(calc(133px + env(safe-area-inset-top,0px) - 50dvh)) scale(1)}}}
+@media (prefers-reduced-motion:reduce){.splash{display:none}header h1{animation:none}}
+</style>
+</head>
+<body>
+<div class="splash" aria-hidden="true"><h1>رؤية <span lang="en" dir="ltr">Roya</span></h1></div>
+<main class="wrap">
+<button type="button" id="openMenu">☰ القائمة</button>
+<header><h1>رؤية <span lang="en" dir="ltr">Roya</span></h1></header>
+<section id="fitSec" aria-labelledby="fitTitle" hidden><h2 id="fitTitle">اعرف مقاسك</h2>
+<form id="fit">
+<input id="height" type="number" inputmode="numeric" min="140" max="210" required placeholder="الطول (سم)" aria-label="الطول بالسنتيمتر">
+<input id="weight" type="number" inputmode="numeric" min="35" max="180" required placeholder="الوزن (كجم)" aria-label="الوزن بالكيلو">
+<button class="primary">احسب مقاسي</button>
+</form>
+<p id="fitOut" aria-live="polite"></p></section>
+<dialog id="detail" aria-label="تفاصيل المنتج"></dialog>
+<dialog id="menu" aria-label="القائمة"><div class="side">
+<div class="mhead"><strong>رؤية <span dir="ltr">Roya</span></strong><button type="button" id="closeMenu" aria-label="قفل">✕</button></div>
+<button type="button" data-go="home">الرئيسية</button>
+<h2>اختار البراند</h2><div class="brands" id="brands"></div>
+<hr>
+<button type="button" data-go="plus">مقاسات خاصة (2XL - 4XL)</button>
+<button type="button" data-go="fit">اعرف مقاسك</button>
+<button type="button" data-go="help">الدعم</button>
+</div></dialog>
+<h2 id="brandTitle" hidden></h2>
+<div id="welcome"></div>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+<section id="checkout" hidden>
+<h2 id="cartTitle">سلتك</h2>
+<div id="cart"></div>
+<form id="form">
+<input id="name" maxlength="60" placeholder="الاسم" required aria-label="الاسم">
+<input id="phone" type="tel" maxlength="15" pattern="[0-9٠-٩+ ]{8,15}" title="اكتب رقم موبايل صحيح" placeholder="رقم الموبايل" required aria-label="رقم الموبايل">
+<textarea id="addr" maxlength="200" rows="2" placeholder="العنوان بالتفصيل" required aria-label="العنوان"></textarea>
+<button class="primary">جهّز الطلب</button>
+</form>
+<div id="out" aria-live="polite"></div>
+</section>
+<section id="helpSec" hidden>
+<h2 id="helpTitle">الدعم</h2>
+<div id="help"></div>
+</section>
+</main>
+<div class="bar" id="bar" hidden><button class="primary" id="go">السلة فاضية</button></div>
+<script>
+// غيّر الرقم هنا بالصيغة الدولية من غير + (مثال الشكل: 2010XXXXXXXX)
+const WHATSAPP = "201145840637";
+const SHAPES={
+tee:"M35 15 15 27l9 18 10-5v45h42V40l10 5 9-18-20-12c-4 10-26 10-30 0z",
+hoodie:"M38 20c2-18 30-18 34 0l20 12-6 48H76V45v43H34V45v35H24l-6-48z",
+pants:"M32 12h46l6 78H62l-7-52-7 52H26z",
+dress:"M42 10h8c2 8 8 8 10 0h8l-4 26 22 54H24l22-54z"};
+// أسماء البراندات: غيّرها هنا. آخر رقم في كل منتج هو ترتيب البراند (يبدأ من 0)
+const BRANDS=["رؤية","براند 2","براند 3","براند 4","براند 5","براند 6"];
+const ITEMS=[
+["تيشيرت مطبوع","tee",300,"تيشيرتات","#b0306a",5],
+["بنطلون رياضي","pants",450,"بناطيل","#333",5],
+["تيشيرت بيزيك","tee",280,"تيشيرتات","#c77d12",3],
+["بنطلون كارجو","pants",580,"بناطيل","#5d6b3a",3],
+["هودي أوفر سايز","hoodie",700,"هوديز","#7a3fb0",4],
+["فستان صيفي","dress",520,"فساتين","#1c7f9c",4],
+["هودي رؤية أبيض","hoodie",650,"هوديز","#ddd",0,"hoodie-white.jpg"],
+["هودي رؤية أسود","hoodie",650,"هوديز","#222",0,"hoodie-black.jpg"],
+["تيشيرت رؤية أحمر","tee",250,"تيشيرتات","#c33",0,"tee-red.jpg"],
+["تيشيرت أزرق بكم طويل","tee",320,"تيشيرتات","#24579f",1,"long-blue.jpg"],
+["هودي بسوستة","hoodie",720,"هوديز","#4a4d63",2],
+["بنطلون جينز","pants",550,"بناطيل","#3d6591",1],
+["فستان كاجوال","dress",600,"فساتين","#8a3f6b",2]];
+const $=id=>document.getElementById(id), money=n=>n.toLocaleString("en-US")+" ج.م";
+let cart=[], cat="الكل", brand=-1;
+let plus=false;
+const PLUS=["2XL","3XL","4XL"];
+const inBrand=p=>plus||p[5]===brand;
+let view="shop";
+function show(v){
+ view=v;
+ $("fitSec").hidden=v!=="fit"; $("helpSec").hidden=v!=="help";
+ $("welcome").hidden=v!=="shop"||brand>=0||plus;
+ $("chips").hidden=$("grid").hidden=v!=="shop"||(brand<0&&!plus);
+ $("checkout").hidden=v!=="shop"||!cart.length;
+ $("bar").hidden=!cart.length;
+ $("brandTitle").hidden=v!=="shop"||(brand<0&&!plus);
+ $("brandTitle").textContent=plus?"مقاسات خاصة":BRANDS[brand]||"";
+}
+const SIZES=["S","M","L","XL"];
+let mySize="M";
+// جدول تقريبي: عدّله حسب مقاسات كل براند
+function fitSize(h,w){
+ if(w>100)return null;
+ let k=w<60?0:w<73?1:w<86?2:3;
+ if(h>=185&&k<3)k++;
+ return SIZES[k];
+}
+function draw(){
+ $("brands").innerHTML=BRANDS.map((b,k)=>`<button aria-pressed="${k===brand}" data-brand="${k}">${b}</button>`).join("");
+ $("chips").innerHTML=["الكل",...new Set(ITEMS.filter(inBrand).map(i=>i[3]))].map(c=>`<button class="chip" aria-pressed="${c===cat}" data-cat="${c}">${c}</button>`).join("");
+ $("grid").innerHTML=ITEMS.map((p,i)=>!inBrand(p)||cat!=="الكل"&&p[3]!==cat?"":`<article class="item"><button type="button" class="open" data-view="${i}" aria-label="تفاصيل ${p[0]}">${p[6]?`<img class="photo" src="${p[6]}" alt="${p[0]}">`:`<div class="pic"><svg viewBox="0 0 110 100" aria-hidden="true"><path fill="${p[4]}" d="${SHAPES[p[1]]}"/></svg></div>`}</button>
+ <div class="info"><span class="muted">${BRANDS[p[5]]}</span><b>${p[0]}</b><span class="price">${money(p[2])}</span><select id="size${i}" aria-label="المقاس">${(plus?PLUS:SIZES).map(z=>`<option${z===mySize?" selected":""}>${z}</option>`).join("")}</select><button class="primary" data-add="${i}">ضيف للسلة</button></div></article>`).join("");
+}
+const total=()=>cart.reduce((s,c)=>s+ITEMS[c.i][2]*c.n,0);
+function drawCart(){
+ $("cart").innerHTML=cart.length?cart.map((c,k)=>`<div class="row"><span>${ITEMS[c.i][0]} - ${BRANDS[ITEMS[c.i][5]]} (${c.size})<br><span class="muted">${money(ITEMS[c.i][2]*c.n)}</span></span><span class="qty"><button data-q="${k}" data-d="1" aria-label="زوّد">+</button>${c.n}<button data-q="${k}" data-d="-1" aria-label="قلّل">−</button></span></div>`).join("")+`<div class="row"><b>الإجمالي (من غير الشحن)</b><b>${money(total())}</b></div>`:'<p class="muted">لسه ما ضفتش حاجة.</p>';
+ const n=cart.reduce((s,c)=>s+c.n,0);
+ $("go").textContent=n?`كمّل الطلب (${n}) · ${money(total())}`:"السلة فاضية";
+ $("out").innerHTML="";
+ show(view);
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button"); if(!b)return;
+ if(b.dataset.brand){plus=false;brand=+b.dataset.brand;cat="الكل";draw();show("shop");scrollTo(0,0)}
+ else if(b.dataset.cat){cat=b.dataset.cat;draw()}
+ else if(b.dataset.add){const i=+b.dataset.add,size=$(b.dataset.from||"size"+i).value,c=cart.find(x=>x.i===i&&x.size===size);c?c.n++:cart.push({i,size,n:1});drawCart();$("detail").close()}
+ else if(b.dataset.view)openDetail(+b.dataset.view);
+ else if(b.id==="closeDetail")$("detail").close();
+ else if(b.dataset.q){const c=cart[b.dataset.q];c.n+=+b.dataset.d;if(!c.n)cart.splice(b.dataset.q,1);drawCart()}
+ else if(b.id==="go"){show("shop");$("cartTitle").scrollIntoView({behavior:"smooth"})}
+});
+$("form").addEventListener("submit",e=>{
+ e.preventDefault();
+ const out=$("out");
+ if(!cart.length){out.textContent="ضيف منتج للسلة الأول.";return}
+ const msg=["طلب جديد من متجر رؤية",...cart.map(c=>`- ${ITEMS[c.i][0]} | ${BRANDS[ITEMS[c.i][5]]} | مقاس ${c.size} | عدد ${c.n} | ${money(ITEMS[c.i][2]*c.n)}`),`الإجمالي: ${money(total())} (من غير الشحن)`,`الاسم: ${$("name").value}`,`الموبايل: ${$("phone").value}`,`العنوان: ${$("addr").value}`].join("\n");
+ out.innerHTML='<textarea id="msg" rows="9" readonly aria-label="نص الطلب"></textarea><button type="button" id="copy">انسخ الطلب</button>'+(WHATSAPP?`<a class="primary" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}">افتح واتساب وابعت الطلب</a><p class="muted">لو ما فتحش، انسخ الطلب وابعته على ${WHATSAPP}</p>`:'<p class="muted">رقم واتساب المتجر لسه ما اتضافش، فالطلب مش هيتبعت.</p>');
+ $("msg").value=msg;
+ $("copy").onclick=()=>navigator.clipboard.writeText(msg).then(()=>$("copy").textContent="اتنسخ").catch(()=>$("msg").select());
+});
+$("fit").addEventListener("submit",e=>{
+ e.preventDefault();
+ const z=fitSize(+$("height").value,+$("weight").value);
+ if(z){mySize=z;draw();$("fitOut").textContent=`مقاسك التقريبي: ${z}. اخترناه لك في المنتجات.`}
+ else $("fitOut").textContent="ممكن تحتاج مقاس أكبر من XL. شوف المقاسات الخاصة من القائمة.";
+});
+$("help").innerHTML=WHATSAPP?`<p>كلمنا على واتساب: <a target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP}">${WHATSAPP}</a></p>`:'<p class="muted">رقم الدعم هيتضاف قريبًا.</p>';
+const menu=$("menu");
+$("openMenu").onclick=()=>menu.showModal();
+menu.addEventListener("click",e=>{
+ const b=e.target.closest("button");
+ if(e.target===menu||b){menu.close()}
+ if(b&&b.dataset.go){
+  const g=b.dataset.go;
+  if(g==="home"||g==="plus"){plus=g==="plus";brand=-1;cat="الكل";draw();show("shop")}else show(g);
+  scrollTo(0,0)}
+});
+// رسومات مؤقتة لحد ما تتحط صور المنتجات الحقيقية
+$("welcome").innerHTML=BRANDS.map((name,k)=>`<button type="button" data-brand="${k}"><span class="shots">${ITEMS.filter(p=>p[5]===k).slice(0,2).map(p=>p[6]?`<img src="${p[6]}" alt="">`:`<svg viewBox="0 0 110 100" aria-hidden="true"><path fill="${p[4]}" d="${SHAPES[p[1]]}"/></svg>`).join("")}</span><b>${name}</b><em>تسوق دلوقتي ←</em></button>`).join("");
+function openDetail(i){
+ const p=ITEMS[i],sizes=plus?PLUS:SIZES,chosen=$("size"+i).value;
+ const shape=`<svg viewBox="0 0 110 100" aria-hidden="true"><path fill="${p[4]}" d="${SHAPES[p[1]]}"/></svg>`;
+ $("detail").innerHTML=`<div class="detail"><button type="button" id="closeDetail">✕ قفل</button>
+ <div class="shot">${p[6]?`<img src="${p[6]}" alt="${p[0]}">`:shape}</div>
+ <h2>${p[0]}</h2><p>${BRANDS[p[5]]} · ${p[3]} · <span class="price">${money(p[2])}</span></p>
+ <select id="dsize" aria-label="المقاس">${sizes.map(z=>`<option${z===chosen?" selected":""}>${z}</option>`).join("")}</select>
+ <button type="button" class="primary" data-add="${i}" data-from="dsize">ضيف للسلة</button></div>`;
+ $("detail").showModal();
+}
+draw();drawCart();show("shop");
+</script>
+
+</body>
+</html>
